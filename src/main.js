@@ -1,6 +1,6 @@
 import { createScene } from './scene.js?v=47-oss2';
 import { createHandTracker } from './hands.js?v=47-oss2';
-import { createGiftUI } from './gifts.js?v=44';
+import { createGiftUI } from './gifts.js?v=45';
 import { createMusicBox } from './audio.js?v=44';
 import { PALETTES } from './palette.js';
 
